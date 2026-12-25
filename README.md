@@ -1,8 +1,8 @@
 # Hi 👋, I'm Jyoti Dixit 
 
-### 🎓 BCA Student | Aspiring Software Developer from India 🇮🇳
+### 🎓 MCA Student | Aspiring Software Developer from India 🇮🇳
 
-I am a motivated BCA student with a strong interest in programming and software development.  
+I am a motivated MCA student with a strong interest in programming and software development.  
 Currently, I am building my skills step by step through practice and projects.
 
 ---
